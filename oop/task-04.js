@@ -11,7 +11,7 @@ class Customer {
 
     constructor(name) {
         this.name = name;
-        this.#customerID = Math.random();
+        this.#customerID = crypto.randomUUID();
     }
 
     get customerID() {
@@ -19,6 +19,6 @@ class Customer {
     }
 }
 
-const customer = new Customer("Ramil")
+const customer = new Customer("Ramil");
 
-console.log(customer.customerID); // Output: 0.5762645479766284
+console.log(customer.customerID); // Output: 1e6f0c46-6766-4e64-b8c0-bd3e0393a0c8

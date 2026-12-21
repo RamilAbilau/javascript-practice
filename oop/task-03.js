@@ -20,10 +20,10 @@ class Product {
 }
 
 const phone = new Product("Телефон", 50000);
-const laptop = new Product("Ноутбук", 120000)
+const laptop = new Product("Ноутбук", 120000);
 
-console.log("Телефон со скидкой 15% : " + phone.getPriceWithDiscount(15));
-console.log("Ноутбук со скидкой 15% : " + laptop.getPriceWithDiscount(15));
+console.log(`${phone.name} со скидкой 15% : ${phone.getPriceWithDiscount(15)}`);
+console.log(`${laptop.name} со скидкой 15% : ${laptop.getPriceWithDiscount(15)}`);
 
 /*
 Output:

@@ -17,4 +17,4 @@ class Product {
 
 const product = new Product("PlayStation", 999);
 
-console.log(product); // Product { name: 'PlayStation', price: 699 }
+console.log(product); // Product { name: 'PlayStation', price: 999 }

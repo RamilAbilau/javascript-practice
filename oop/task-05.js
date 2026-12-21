@@ -12,16 +12,16 @@ class Customer {
 
     constructor(name) {
         this.name = name;
-        this.#customerID = Math.random();
+        this.#customerID = crypto.randomUUID();
     }
 
     getCustomerInfo() {
-        return "Покупатель: " + this.name + ", ID: " + this.#customerID;
+        return `Покупатель: ${this.name}, ID: ${this.#customerID}`;
     }
 }
 
 const customer = new Customer("Ramil");
 
-console.log(customer.getCustomerInfo()); // Output: Покупатель: Ramil, ID: 0.17809717686992044
+console.log(customer.getCustomerInfo()); // Output: Покупатель: Ramil, ID: c7e2ac34-dbf1-47d3-9626-e526fade4850
 
 console.log(customer.customerID); // Output: undefined
